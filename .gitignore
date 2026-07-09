@@ -1,0 +1,42 @@
+@"
+# Virtual Environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Data
+src/data/raw/
+src/data/processed/
+
+# Models
+checkpoints/
+*.pt
+*.pth
+*.bin
+
+# Parquet datasets
+*.parquet
+*.arrow
+*.bz2
+*.tar.gz
+*.zip
+
+# Logs
+wandb/
+runs/
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore
